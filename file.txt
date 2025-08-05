@@ -1,0 +1,3858 @@
+[
+  {
+    "question": "Will Trump repeal Presidential term limits?",
+    "outcome": {
+      "Yes": 0.007,
+      "No": 0.993
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "X and Truth Social merger announced before August?",
+    "outcome": {
+      "Yes": 0.0055,
+      "No": 0.9945
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump impose large tariffs in his first 6 months? ",
+    "outcome": {
+      "Yes": 0.9715,
+      "No": 0.0285
+    },
+    "endDate": "2025-08-31T12:00:00Z"
+  },
+  {
+    "question": "Bird flu pandemic before August 2025?",
+    "outcome": {
+      "Yes": 0.007,
+      "No": 0.993
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "Doge ETF approved by July 31?",
+    "outcome": {
+      "Yes": 0.0285,
+      "No": 0.9715
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "Ripple ETF approved by July 31?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "Litecoin ETF approved by July 31?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "Fed rate hike in 2025?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "US recession in 2025?",
+    "outcome": {
+      "Yes": 0.195,
+      "No": 0.805
+    },
+    "endDate": "2026-02-28T12:00:00Z"
+  },
+  {
+    "question": "Fed emergency rate cut in 2025?",
+    "outcome": {
+      "Yes": 0.09,
+      "No": 0.91
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Tether insolvent in 2025?",
+    "outcome": {
+      "Yes": 0.035,
+      "No": 0.965
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "USDT depeg in 2025?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Weed rescheduled in 2025?",
+    "outcome": {
+      "Yes": 0.265,
+      "No": 0.735
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Ukraine joins NATO in 2025?",
+    "outcome": {
+      "Yes": 0.0335,
+      "No": 0.9665
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Khamenei out as Supreme Leader of Iran in 2025?",
+    "outcome": {
+      "Yes": 0.265,
+      "No": 0.735
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Nuclear weapon detonation in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Russia x Ukraine ceasefire in 2025?",
+    "outcome": {
+      "Yes": 0.215,
+      "No": 0.785
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Putin out as President of Russia in 2025?",
+    "outcome": {
+      "Yes": 0.07,
+      "No": 0.93
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Netanyahu out in 2025?",
+    "outcome": {
+      "Yes": 0.18,
+      "No": 0.82
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will no Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.18,
+      "No": 0.82
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 1 Fed rate cut happen in 2025?",
+    "outcome": {
+      "Yes": 0.245,
+      "No": 0.755
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 2 Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.345,
+      "No": 0.655
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 3 Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.115,
+      "No": 0.885
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 4 Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.0565,
+      "No": 0.9435
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 5 Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.0225,
+      "No": 0.9775
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 8+ Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.0215,
+      "No": 0.9785
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 7 Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.008,
+      "No": 0.992
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will 6 Fed rate cuts happen in 2025?",
+    "outcome": {
+      "Yes": 0.0165,
+      "No": 0.9835
+    },
+    "endDate": "2025-12-10T12:00:00Z"
+  },
+  {
+    "question": "Will SpaceX have less than 100 launches in 2025?",
+    "outcome": {
+      "Yes": 0.0055,
+      "No": 0.9945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will SpaceX have between 100-119 launches in 2025?",
+    "outcome": {
+      "Yes": 0.002,
+      "No": 0.998
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will SpaceX have between 120-139 launches in 2025?",
+    "outcome": {
+      "Yes": 0.032,
+      "No": 0.968
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will SpaceX have between 140-159 launches in 2025?",
+    "outcome": {
+      "Yes": 0.07,
+      "No": 0.93
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will SpaceX have between 160-179 launches in 2025?",
+    "outcome": {
+      "Yes": 0.775,
+      "No": 0.225
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will SpaceX have between 180-199 launches in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will SpaceX have 200 or more launches in 2025?",
+    "outcome": {
+      "Yes": 0.0265,
+      "No": 0.9735
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+    "outcome": {
+      "Yes": 0.615,
+      "No": 0.385
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Microsoft be the largest company in the world by market cap on December 31?",
+    "outcome": {
+      "Yes": 0.255,
+      "No": 0.745
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Apple be the largest company in the world by market cap on December 31?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Alphabet be the largest company in the world by market cap on December 31?",
+    "outcome": {
+      "Yes": 0.022,
+      "No": 0.978
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Tesla be the largest company in the world by market cap on December 31?",
+    "outcome": {
+      "Yes": 0.0305,
+      "No": 0.9695
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Sundar Pichai out as Google CEO in 2025?",
+    "outcome": {
+      "Yes": 0.125,
+      "No": 0.875
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Tim Cook out as Apple CEO in 2025?",
+    "outcome": {
+      "Yes": 0.095,
+      "No": 0.905
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Dan Clancy out as Twitch CEO in 2025?",
+    "outcome": {
+      "Yes": 0.195,
+      "No": 0.805
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Andy Jassy out as Amazon CEO in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Brian Armstrong out as Coinbase CEO in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Amazon be the largest company in the world by market cap on December 31?",
+    "outcome": {
+      "Yes": 0.0065,
+      "No": 0.9935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Saudi Aramco be the largest company in the world by market cap on December 31?",
+    "outcome": {
+      "Yes": 0.004,
+      "No": 0.996
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Sam Altman out as OpenAI CEO in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin reach $1,000,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.0275,
+      "No": 0.9725
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin reach $250,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin reach $200,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.155,
+      "No": 0.845
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin reach $150,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.5,
+      "No": 0.5
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin reach $130,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.785,
+      "No": 0.215
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin dip to $70,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.145,
+      "No": 0.855
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin dip to $50,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bitcoin dip to $20,000 by December 31, 2025?",
+    "outcome": {
+      "Yes": 0.0235,
+      "No": 0.9765
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ethereum hit $10,000 by December 31?",
+    "outcome": {
+      "Yes": 0.0515,
+      "No": 0.9485
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ethereum hit $8,000 by December 31?",
+    "outcome": {
+      "Yes": 0.095,
+      "No": 0.905
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ethereum hit $7,000 by December 31?",
+    "outcome": {
+      "Yes": 0.15,
+      "No": 0.85
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ethereum hit $6,000 by December 31?",
+    "outcome": {
+      "Yes": 0.235,
+      "No": 0.765
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ethereum hit $5,000 by December 31?",
+    "outcome": {
+      "Yes": 0.375,
+      "No": 0.625
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ethereum hit $4,000 by December 31?",
+    "outcome": {
+      "Yes": 0.665,
+      "No": 0.335
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ethereum dip to $1,000 by December 31?",
+    "outcome": {
+      "Yes": 0.07,
+      "No": 0.93
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "One Direction reunion in 2025?",
+    "outcome": {
+      "Yes": 0.08,
+      "No": 0.92
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Britney Spears tour in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Nara & Lucky divorce in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Selena Gomez married in 2025?",
+    "outcome": {
+      "Yes": 0.5035,
+      "No": 0.4965
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Lana Del Rey divorce in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Taylor Swift and Travis Kelce engaged in 2025?",
+    "outcome": {
+      "Yes": 0.385,
+      "No": 0.615
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Hailey Bieber pregnant in 2025?",
+    "outcome": {
+      "Yes": 0.285,
+      "No": 0.715
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Ripple ETF approved in 2025?",
+    "outcome": {
+      "Yes": 0.862,
+      "No": 0.138
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "New pandemic in 2025?",
+    "outcome": {
+      "Yes": 0.0835,
+      "No": 0.9165
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Doge ETF approved in 2025?",
+    "outcome": {
+      "Yes": 0.8,
+      "No": 0.2
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the US confirm that aliens exist in 2025?",
+    "outcome": {
+      "Yes": 0.0415,
+      "No": 0.9585
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "MicroStrategy sells any Bitcoin in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close under $2,500 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.0245,
+      "No": 0.9755
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $2,500-2,600 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.02,
+      "No": 0.98
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $2,600-2,700 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.015,
+      "No": 0.985
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $2,700-2,800 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.016,
+      "No": 0.984
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $2,800-2,900 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.042,
+      "No": 0.958
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $2,900-3,000 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.0575,
+      "No": 0.9425
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $3,000-3,100 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $3,100-3,200 at the end of 2025?",
+    "outcome": {
+      "Yes": 0.125,
+      "No": 0.875
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Gold close at $3,200 or more at the end of 2025?",
+    "outcome": {
+      "Yes": 0.695,
+      "No": 0.305
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US national Bitcoin reserve in 2025?",
+    "outcome": {
+      "Yes": 0.305,
+      "No": 0.695
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 2025 be the hottest year on record?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Kim Jong Un visit US in 2025?",
+    "outcome": {
+      "Yes": 0.021,
+      "No": 0.979
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Harry & Meghan divorce in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Trump divorce in 2025?",
+    "outcome": {
+      "Yes": 0.034,
+      "No": 0.966
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Bird flu vaccine in 2025?",
+    "outcome": {
+      "Yes": 0.125,
+      "No": 0.875
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Jay-Z & Beyonc\u00e9 divorce in 2025?",
+    "outcome": {
+      "Yes": 0.08,
+      "No": 0.92
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump win Nobel Peace Prize in 2025?",
+    "outcome": {
+      "Yes": 0.062,
+      "No": 0.938
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Maduro out in 2025?",
+    "outcome": {
+      "Yes": 0.105,
+      "No": 0.895
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Israel withdraws from Gaza in 2025?",
+    "outcome": {
+      "Yes": 0.375,
+      "No": 0.625
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will a new country buy Bitcoin in 2025?",
+    "outcome": {
+      "Yes": 0.475,
+      "No": 0.525
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Kraken IPO in 2025?",
+    "outcome": {
+      "Yes": 0.27,
+      "No": 0.73
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Supreme Court vacancy in 2025?",
+    "outcome": {
+      "Yes": 0.105,
+      "No": 0.895
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Google have the top AI model on December 31?",
+    "outcome": {
+      "Yes": 0.425,
+      "No": 0.575
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will OpenAI have the top AI model on December 31?",
+    "outcome": {
+      "Yes": 0.36,
+      "No": 0.64
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will xAI have the top AI model on December 31?",
+    "outcome": {
+      "Yes": 0.135,
+      "No": 0.865
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Anthropic have the top AI model on December 31?",
+    "outcome": {
+      "Yes": 0.0365,
+      "No": 0.9635
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Meta have the top AI model on December 31?",
+    "outcome": {
+      "Yes": 0.033,
+      "No": 0.967
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will DeepSeek have the top AI model on December 31?",
+    "outcome": {
+      "Yes": 0.0225,
+      "No": 0.9775
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Alibaba have the top AI model on December 31?",
+    "outcome": {
+      "Yes": 0.009,
+      "No": 0.991
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "NYSE marketwide circuit breaker in 2025?",
+    "outcome": {
+      "Yes": 0.12,
+      "No": 0.88
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Avatar 3 be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0835,
+      "No": 0.9165
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Wicked: For Good be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0855,
+      "No": 0.9145
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Superman be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0245,
+      "No": 0.9755
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will The Fantastic Four: First Steps be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0385,
+      "No": 0.9615
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Jurassic World: Rebirth be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0095,
+      "No": 0.9905
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Captain America: Brave New World be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Zootopia 2 be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.3945,
+      "No": 0.6055
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Thunderbolts be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will How to Train Your Dragon be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will A Minecraft Movie be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.242,
+      "No": 0.758
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Lilo & Stitch be the top grossing movie of 2025?",
+    "outcome": {
+      "Yes": 0.0555,
+      "No": 0.9445
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will less than 4 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.0785,
+      "No": 0.9215
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 4-6 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.6305,
+      "No": 0.3695
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 7-9 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.2,
+      "No": 0.8
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 10-12 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.04,
+      "No": 0.96
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 13-15 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.013,
+      "No": 0.987
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 16-18 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 19-21 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.004,
+      "No": 0.996
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 22-24 SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 25 or more SpaceX Starship launches successfully reach Space in 2025?",
+    "outcome": {
+      "Yes": 0.003,
+      "No": 0.997
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Assad leaves Russia before 2026?",
+    "outcome": {
+      "Yes": 0.115,
+      "No": 0.885
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "AI wins IMO gold medal in 2025?",
+    "outcome": {
+      "Yes": 0.13,
+      "No": 0.87
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Litecoin ETF approved in 2025?",
+    "outcome": {
+      "Yes": 0.855,
+      "No": 0.145
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Cardano ETF in 2025?",
+    "outcome": {
+      "Yes": 0.83,
+      "No": 0.17
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Pepe ETF in 2025?",
+    "outcome": {
+      "Yes": 0.093,
+      "No": 0.907
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Macron out in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Aaron Rodgers retire?",
+    "outcome": {
+      "Yes": 0.0405,
+      "No": 0.9595
+    },
+    "endDate": "2025-09-04T12:00:00Z"
+  },
+  {
+    "question": "Will Kirk Cousins get cut/traded by the Falcons?",
+    "outcome": {
+      "Yes": 0.21,
+      "No": 0.79
+    },
+    "endDate": "2025-09-04T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport less than 250,000?",
+    "outcome": {
+      "Yes": 0.2555,
+      "No": 0.7445
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 250,000-500,000 people?",
+    "outcome": {
+      "Yes": 0.62,
+      "No": 0.38
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 500,000-750,000- people?",
+    "outcome": {
+      "Yes": 0.087,
+      "No": 0.913
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 750,000-1,000,000 people?",
+    "outcome": {
+      "Yes": 0.025,
+      "No": 0.975
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 1,000,000-1,250,000 people?",
+    "outcome": {
+      "Yes": 0.006,
+      "No": 0.994
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 1,250,000-1,500,000 people?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 1,500,000-1,750,000 people?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 1,750,000-2,000,000 people?",
+    "outcome": {
+      "Yes": 0.003,
+      "No": 0.997
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 2,000,000 or more people?",
+    "outcome": {
+      "Yes": 0.005,
+      "No": 0.995
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will U.S. National debt surpass $38 trillion in 2025?",
+    "outcome": {
+      "Yes": 0.865,
+      "No": 0.135
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump deport 750,000 or more people in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Magnificent 7 shrinks below 25% of S&P 500 in 2025?",
+    "outcome": {
+      "Yes": 0.062,
+      "No": 0.938
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Vikings trade JJ McCarthy?",
+    "outcome": {
+      "Yes": 0.0065,
+      "No": 0.9935
+    },
+    "endDate": "2025-09-11T12:00:00Z"
+  },
+  {
+    "question": "Will the next UK election is called by December 31?",
+    "outcome": {
+      "Yes": 0.082,
+      "No": 0.918
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Andrew Tate guilty of human trafficking in 2025?",
+    "outcome": {
+      "Yes": 0.115,
+      "No": 0.885
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump cut taxes on high earners in 2025?",
+    "outcome": {
+      "Yes": 0.11,
+      "No": 0.89
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump cut corporate taxes in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Waymo surpass Uber SF market share in 2025?",
+    "outcome": {
+      "Yes": 0.295,
+      "No": 0.705
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Bezos announce Washington Post sale in 2025?",
+    "outcome": {
+      "Yes": 0.145,
+      "No": 0.855
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "OpenAI announces it has achieved AGI in 2025?",
+    "outcome": {
+      "Yes": 0.11,
+      "No": 0.89
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump acquire Greenland in 2025?",
+    "outcome": {
+      "Yes": 0.0345,
+      "No": 0.9655
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Elon Musk trillionaire in 2025?",
+    "outcome": {
+      "Yes": 0.045,
+      "No": 0.955
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump be impeached in 2025?",
+    "outcome": {
+      "Yes": 0.046,
+      "No": 0.954
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Travis hunter only play offense?",
+    "outcome": {
+      "Yes": 0.192,
+      "No": 0.808
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Travis Hunter only play defense?",
+    "outcome": {
+      "Yes": 0.003,
+      "No": 0.997
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Travis Hunter play offense and defense?",
+    "outcome": {
+      "Yes": 0.69,
+      "No": 0.31
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Travis Hunter doesn't play Offense or Defense in first 4 games?",
+    "outcome": {
+      "Yes": 0.0105,
+      "No": 0.9895
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Trump takes Panama Canal in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Congressional term limits in 2025? ",
+    "outcome": {
+      "Yes": 0.0655,
+      "No": 0.9345
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US government shutdown in 2025?",
+    "outcome": {
+      "Yes": 0.405,
+      "No": 0.595
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Bayrou out as French PM in 2025?",
+    "outcome": {
+      "Yes": 0.66,
+      "No": 0.34
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 'Avatar: Fire and Ash' have the best domestic opening weekend in 2025?",
+    "outcome": {
+      "Yes": 0.181,
+      "No": 0.819
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 'The Fantastic Four: First Steps' have the best domestic opening weekend in 2025?",
+    "outcome": {
+      "Yes": 0.025,
+      "No": 0.975
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 'Zootopia 2' have the best domestic opening weekend in 2025?",
+    "outcome": {
+      "Yes": 0.13,
+      "No": 0.87
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 'Wicked: For Good' have the best domestic opening weekend in 2025?",
+    "outcome": {
+      "Yes": 0.046,
+      "No": 0.954
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 'A Minecraft Movie' have the best domestic opening weekend in 2025?",
+    "outcome": {
+      "Yes": 0.6295,
+      "No": 0.3705
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 'Michael' have the best domestic opening weekend in 2025?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Gavin Newsom out as California Governor in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Karen Bass out as Mayor of LA in 2025?",
+    "outcome": {
+      "Yes": 0.081,
+      "No": 0.919
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Yoon be sentenced to prison in 2025?",
+    "outcome": {
+      "Yes": 0.235,
+      "No": 0.765
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "U.S. enacts AI safety bill in 2025?",
+    "outcome": {
+      "Yes": 0.245,
+      "No": 0.755
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Caitlin Clark stalker pleads guilty?",
+    "outcome": {
+      "Yes": 0.546,
+      "No": 0.454
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit Israel in 2025?",
+    "outcome": {
+      "Yes": 0.3,
+      "No": 0.7
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit Mexico in 2025?",
+    "outcome": {
+      "Yes": 0.095,
+      "No": 0.905
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit Japan in 2025?",
+    "outcome": {
+      "Yes": 0.51,
+      "No": 0.49
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit Germany in 2025?",
+    "outcome": {
+      "Yes": 0.4,
+      "No": 0.6
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit South Korea in 2025?",
+    "outcome": {
+      "Yes": 0.645,
+      "No": 0.355
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit France in 2025?",
+    "outcome": {
+      "Yes": 0.425,
+      "No": 0.575
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US national Solana reserve in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US national XRP reserve in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US national Ethereum reserve in 2025?",
+    "outcome": {
+      "Yes": 0.175,
+      "No": 0.825
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US national Dogecoin reserve in 2025?",
+    "outcome": {
+      "Yes": 0.063,
+      "No": 0.937
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will NBA competitor raise >$3b in 2025?",
+    "outcome": {
+      "Yes": 0.1905,
+      "No": 0.8095
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit Russia in 2025?",
+    "outcome": {
+      "Yes": 0.095,
+      "No": 0.905
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit Ukraine in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit Taiwan in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Texas Strategic Bitcoin Reserve Act (H.B. 1598) signed in 2025?",
+    "outcome": {
+      "Yes": 0.0255,
+      "No": 0.9745
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Obama divorce in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "GTA VI released in 2025?",
+    "outcome": {
+      "Yes": 0.052,
+      "No": 0.948
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Zuckerberg divorce in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Kamala Harris divorce in 2025?",
+    "outcome": {
+      "Yes": 0.0235,
+      "No": 0.9765
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Trump abolishes the Federal Income Tax in 2025?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Iran close the Strait of Hormuz in 2025?",
+    "outcome": {
+      "Yes": 0.135,
+      "No": 0.865
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Donald Trump visit China in 2025?",
+    "outcome": {
+      "Yes": 0.45,
+      "No": 0.55
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Ryan Reynolds & Blake Lively divorce in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Is John McAfee alive?",
+    "outcome": {
+      "Yes": 0.019,
+      "No": 0.981
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump cut long term capital gains tax in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Trump removed via 25th Amendment in 2025?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump resign in 2025?",
+    "outcome": {
+      "Yes": 0.039,
+      "No": 0.961
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will DeepSeek have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.095,
+      "No": 0.905
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Anthropic have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.105,
+      "No": 0.895
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Meta have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.13,
+      "No": 0.87
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Zhipu AI have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.0735,
+      "No": 0.9265
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Mistral have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.0525,
+      "No": 0.9475
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Alibaba have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Nvidia have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.05,
+      "No": 0.95
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will 01A1 have a #1 AI model this year?",
+    "outcome": {
+      "Yes": 0.05,
+      "No": 0.95
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Israel and Saudi Arabia normalize relations in 2025?",
+    "outcome": {
+      "Yes": 0.185,
+      "No": 0.815
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will China invade Taiwan in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "X Money launch in 2025?",
+    "outcome": {
+      "Yes": 0.835,
+      "No": 0.165
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Kim Jong Un out as Supreme Leader of North Korea in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Iran Nuke in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon Musk win Nobel Peace Prize in 2025?",
+    "outcome": {
+      "Yes": 0.0215,
+      "No": 0.9785
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Jerome Powell out as Fed Chair in 2025?",
+    "outcome": {
+      "Yes": 0.195,
+      "No": 0.805
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "North Korea x South Korea military clash by December 31?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "China x Taiwan military clash by December 31?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will North Korea invade South Korea in 2025?",
+    "outcome": {
+      "Yes": 0.033,
+      "No": 0.967
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "China x India military clash by December 31?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "China x Philippines military clash by December 31?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Venezuela invade Guyana in 2025?",
+    "outcome": {
+      "Yes": 0.09,
+      "No": 0.91
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "NATO/EU troops fighting in Ukraine in 2025?",
+    "outcome": {
+      "Yes": 0.0745,
+      "No": 0.9255
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "dogwifhat on the sphere in 2025?",
+    "outcome": {
+      "Yes": 0.095,
+      "No": 0.905
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump & Elon reduce the deficit in 2025? ",
+    "outcome": {
+      "Yes": 0.206,
+      "No": 0.794
+    },
+    "endDate": "2026-02-28T12:00:00Z"
+  },
+  {
+    "question": "Will Mavericks fire GM Nico Harrison?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "Starmer out in 2025?",
+    "outcome": {
+      "Yes": 0.125,
+      "No": 0.875
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Milei out as President of Argentina in 2025?",
+    "outcome": {
+      "Yes": 0.07,
+      "No": 0.93
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Meloni out as Prime Minister of Italy in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Joe Biden book deal in 2025?",
+    "outcome": {
+      "Yes": 0.395,
+      "No": 0.605
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the U.S. take over Gaza in 2025?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US-Iran nuclear deal in 2025?",
+    "outcome": {
+      "Yes": 0.275,
+      "No": 0.725
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will LLA hold the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.24,
+      "No": 0.76
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will UP hold the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.72,
+      "No": 0.28
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will PRO hold the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.005,
+      "No": 0.995
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will UCR hold the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.0045,
+      "No": 0.9955
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will HNP hold the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.0045,
+      "No": 0.9955
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will FIT-U hold the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.0045,
+      "No": 0.9955
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will SER hold the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.004,
+      "No": 0.996
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will LLA win the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.835,
+      "No": 0.165
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will UP win the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.135,
+      "No": 0.865
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will PRO win the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.006,
+      "No": 0.994
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will UCR win the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.0055,
+      "No": 0.9945
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will HNP win the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.0045,
+      "No": 0.9955
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will FIT-U win the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.0045,
+      "No": 0.9955
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "Will SER win the most seats in the Chamber of Deputies following the 2025 Argentina election?",
+    "outcome": {
+      "Yes": 0.006,
+      "No": 0.994
+    },
+    "endDate": "2025-10-26T12:00:00Z"
+  },
+  {
+    "question": "US Treasury transactions on blockchain in 2025?",
+    "outcome": {
+      "Yes": 0.205,
+      "No": 0.795
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut less than $50b in federal spending in 2025?",
+    "outcome": {
+      "Yes": 0.915,
+      "No": 0.085
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut between $50-100b in federal spending in 2025?",
+    "outcome": {
+      "Yes": 0.038,
+      "No": 0.962
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut between $100-150b in federal spending in 2025?",
+    "outcome": {
+      "Yes": 0.0055,
+      "No": 0.9945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut between $150-200b in federal spending in 2025?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut between $200-250b in federal spending in 2025?",
+    "outcome": {
+      "Yes": 0.005,
+      "No": 0.995
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut more than $250b in federal spending in 2025?",
+    "outcome": {
+      "Yes": 0.0215,
+      "No": 0.9785
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon cut the budget by at least 10% in 2025?",
+    "outcome": {
+      "Yes": 0.018,
+      "No": 0.982
+    },
+    "endDate": "2026-02-28T12:00:00Z"
+  },
+  {
+    "question": "Will Elon cut the budget by at least 5% in 2025?",
+    "outcome": {
+      "Yes": 0.0235,
+      "No": 0.9765
+    },
+    "endDate": "2026-02-28T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut less than 50k employees in 2025?",
+    "outcome": {
+      "Yes": 0.029,
+      "No": 0.971
+    },
+    "endDate": "2026-01-06T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut 50-100k employees in 2025?",
+    "outcome": {
+      "Yes": 0.19,
+      "No": 0.81
+    },
+    "endDate": "2026-01-06T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut 100-150k employees in 2025?",
+    "outcome": {
+      "Yes": 0.525,
+      "No": 0.475
+    },
+    "endDate": "2026-01-06T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut 150-200k employees in 2025?",
+    "outcome": {
+      "Yes": 0.16,
+      "No": 0.84
+    },
+    "endDate": "2026-01-06T12:00:00Z"
+  },
+  {
+    "question": "Will Elon and DOGE cut more than 200k employees in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2026-01-06T12:00:00Z"
+  },
+  {
+    "question": "Ukraine agrees not to join NATO in 2025? ",
+    "outcome": {
+      "Yes": 0.105,
+      "No": 0.895
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Ukraine recognizes Russian sovereignty over Ukrainian territory in 2025?",
+    "outcome": {
+      "Yes": 0.045,
+      "No": 0.955
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will inflation reach more than 3% in 2025?",
+    "outcome": {
+      "Yes": 0.53,
+      "No": 0.47
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will inflation reach more than 4% in 2025?",
+    "outcome": {
+      "Yes": 0.165,
+      "No": 0.835
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will inflation reach more than 5% in 2025?",
+    "outcome": {
+      "Yes": 0.1,
+      "No": 0.9
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will inflation reach more than 6% in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will inflation reach more than 8% in 2025?",
+    "outcome": {
+      "Yes": 0.043,
+      "No": 0.957
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will inflation reach more than 10% in 2025?",
+    "outcome": {
+      "Yes": 0.042,
+      "No": 0.958
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the U.S. abandon Syrian base before August?",
+    "outcome": {
+      "Yes": 0.014,
+      "No": 0.986
+    },
+    "endDate": "2025-07-31T12:00:00Z"
+  },
+  {
+    "question": "Gaza mass population relocation in 2025?",
+    "outcome": {
+      "Yes": 0.14,
+      "No": 0.86
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will DOGE balance the budget in 2025?",
+    "outcome": {
+      "Yes": 0.033,
+      "No": 0.967
+    },
+    "endDate": "2026-01-31T12:00:00Z"
+  },
+  {
+    "question": "Will Elon Musk buy OpenAI in 2025?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Japan prime minister Ishiba out in 2025?",
+    "outcome": {
+      "Yes": 0.63,
+      "No": 0.37
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "South Korea First Lady Keon-hee arrested in 2025?",
+    "outcome": {
+      "Yes": 0.91,
+      "No": 0.09
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "OpenAI acquired in 2025?",
+    "outcome": {
+      "Yes": 0.07,
+      "No": 0.93
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "OpenAI becomes a for-profit in 2025?",
+    "outcome": {
+      "Yes": 0.375,
+      "No": 0.625
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Sam Altman get OpenAI equity in 2025?",
+    "outcome": {
+      "Yes": 0.32,
+      "No": 0.68
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Leonardo DiCaprio engaged in 2025?",
+    "outcome": {
+      "Yes": 0.115,
+      "No": 0.885
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Bill Belichick engaged in 2025?",
+    "outcome": {
+      "Yes": 0.4315,
+      "No": 0.5685
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Russia capture Kupiansk by August 31?",
+    "outcome": {
+      "Yes": 0.08,
+      "No": 0.92
+    },
+    "endDate": "2025-08-31T12:00:00Z"
+  },
+  {
+    "question": "Will SOL flip ETH in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump end Department of Education in 2025?",
+    "outcome": {
+      "Yes": 0.079,
+      "No": 0.921
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ukraine agree to give up Russian territory in Kursk?",
+    "outcome": {
+      "Yes": 0.045,
+      "No": 0.955
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ukraine agree to give up the rest of Donbas?",
+    "outcome": {
+      "Yes": 0.042,
+      "No": 0.958
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "AI model scores \u2265 90% on FrontierMath Benchmark in 2025?",
+    "outcome": {
+      "Yes": 0.105,
+      "No": 0.895
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Russia rejoin the G7 in 2025?",
+    "outcome": {
+      "Yes": 0.027,
+      "No": 0.973
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Ukraine election called in 2025?",
+    "outcome": {
+      "Yes": 0.125,
+      "No": 0.875
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will LDP hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.996,
+      "No": 0.004
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will CDP hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.002,
+      "No": 0.998
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will Komeito hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.001,
+      "No": 0.999
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will JIP hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will JCP hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will DPP hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will Reiwa Shinsengumi hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will Mintsuku hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will SDP hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.001,
+      "No": 0.999
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will DIY hold the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.001,
+      "No": 0.999
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will LDP win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.802,
+      "No": 0.198
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will CDP win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.171,
+      "No": 0.829
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will Komeito win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will JIP win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will JCP win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.002,
+      "No": 0.998
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will DPP win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0075,
+      "No": 0.9925
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will Reiwa Shinsengumi win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.002,
+      "No": 0.998
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will Mintsuku win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will SDP win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will DIY win the most seats in the House of Councillors following the 2025 Japan election?",
+    "outcome": {
+      "Yes": 0.0055,
+      "No": 0.9945
+    },
+    "endDate": "2025-07-27T12:00:00Z"
+  },
+  {
+    "question": "Will any country leave NATO in 2025?",
+    "outcome": {
+      "Yes": 0.045,
+      "No": 0.955
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Ukraine election held in 2025?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Hayden Davis in jail in 2025?",
+    "outcome": {
+      "Yes": 0.136,
+      "No": 0.864
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will OpenAI release an open source model in 2025?",
+    "outcome": {
+      "Yes": 0.9055,
+      "No": 0.0945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Eric Adams finish his term as NYC mayor?",
+    "outcome": {
+      "Yes": 0.9555,
+      "No": 0.0445
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Eric Adams be removed as NYC mayor?",
+    "outcome": {
+      "Yes": 0.042,
+      "No": 0.958
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "U.S. recognizes Russian sovereignty over Crimea in 2025? ",
+    "outcome": {
+      "Yes": 0.14,
+      "No": 0.86
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Dave Portnoy in jail in 2025?",
+    "outcome": {
+      "Yes": 0.0545,
+      "No": 0.9455
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump create a DOGE dividend in 2025? ",
+    "outcome": {
+      "Yes": 0.047,
+      "No": 0.953
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Megaquake in 2025?",
+    "outcome": {
+      "Yes": 0.395,
+      "No": 0.605
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Kim Jong Un in 2025?",
+    "outcome": {
+      "Yes": 0.125,
+      "No": 0.875
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Xi Jinping in 2025?",
+    "outcome": {
+      "Yes": 0.69,
+      "No": 0.31
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Ali Khamenei in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Lai Ching-te in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Lula da Silva in 2025?",
+    "outcome": {
+      "Yes": 0.448,
+      "No": 0.552
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with MrBeast in 2025?",
+    "outcome": {
+      "Yes": 0.09,
+      "No": 0.91
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Jair Bolsonaro in 2025?",
+    "outcome": {
+      "Yes": 0.11,
+      "No": 0.89
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Yoon Suk Yeol in 2025?",
+    "outcome": {
+      "Yes": 0.0315,
+      "No": 0.9685
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with Abdel Fattah El-Sisi in 2025?",
+    "outcome": {
+      "Yes": 0.62,
+      "No": 0.38
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump meet with iShowSpeed in 2025?",
+    "outcome": {
+      "Yes": 0.115,
+      "No": 0.885
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "US recognizes Russian sovereignty over Ukraine?",
+    "outcome": {
+      "Yes": 0.135,
+      "No": 0.865
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Stacey Abrams be arrested in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Trump abolishes IRS in 2025?",
+    "outcome": {
+      "Yes": 0.045,
+      "No": 0.955
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Trump withdraw the U.S. from NATO in 2025?",
+    "outcome": {
+      "Yes": 0.0365,
+      "No": 0.9635
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "New Air Force One in 2025?",
+    "outcome": {
+      "Yes": 0.09,
+      "No": 0.91
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Bybit insolvent in 2025?",
+    "outcome": {
+      "Yes": 0.06,
+      "No": 0.94
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "New Coronavirus Pandemic in 2025?",
+    "outcome": {
+      "Yes": 0.07,
+      "No": 0.93
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Vaccine for new COVID disease in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Luigi Mangione plea deal in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will RFK end Polio vaccine recommendation in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will RFK end COVID-19 vaccine recommendation in 2025?",
+    "outcome": {
+      "Yes": 0.27,
+      "No": 0.73
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will RFK end HPV vaccine recommendation in 2025?",
+    "outcome": {
+      "Yes": 0.14,
+      "No": 0.86
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will RFK end Influenza vaccine recommendation in 2025?",
+    "outcome": {
+      "Yes": 0.065,
+      "No": 0.935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will RFK end Hepatitis B vaccine recommendation in 2025?",
+    "outcome": {
+      "Yes": 0.12,
+      "No": 0.88
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will RFK end Measles Mumps and Rubella vaccine recommendation in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Trump cabinet member out in 2025?",
+    "outcome": {
+      "Yes": 0.685,
+      "No": 0.315
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Zelensky resigns in 2025?",
+    "outcome": {
+      "Yes": 0.07,
+      "No": 0.93
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will MicroStrategy announce bankruptcy in 2025?",
+    "outcome": {
+      "Yes": 0.045,
+      "No": 0.955
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Luigi Mangione mistrial?",
+    "outcome": {
+      "Yes": 0.114,
+      "No": 0.886
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will an Erewhon open in NYC in 2025?",
+    "outcome": {
+      "Yes": 0.0515,
+      "No": 0.9485
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the 10-year Treasury yield dip below 4% in 2025?",
+    "outcome": {
+      "Yes": 0.573,
+      "No": 0.427
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the 10-year Treasury yield dip below 3.5% in 2025?",
+    "outcome": {
+      "Yes": 0.185,
+      "No": 0.815
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the 10-year Treasury yield dip below 3.0% in 2025?",
+    "outcome": {
+      "Yes": 0.085,
+      "No": 0.915
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the 10-year Treasury yield dip below 2.0% in 2025?",
+    "outcome": {
+      "Yes": 0.0285,
+      "No": 0.9715
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will the 10-year Treasury yield dip below 1.0% in 2025?",
+    "outcome": {
+      "Yes": 0.024,
+      "No": 0.976
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will MicroStrategy be margin called in 2025?",
+    "outcome": {
+      "Yes": 0.055,
+      "No": 0.945
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will MicroStrategy be forced to liquidate Bitcoin holdings in 2025?",
+    "outcome": {
+      "Yes": 0.0405,
+      "No": 0.9595
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Trump agrees to send U.S. peacekeeping force to Ukraine?",
+    "outcome": {
+      "Yes": 0.05,
+      "No": 0.95
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "EU/NATO country announces peacekeeping force in Ukraine?",
+    "outcome": {
+      "Yes": 0.0975,
+      "No": 0.9025
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Romanian politician Georgescu guilty in 2025?",
+    "outcome": {
+      "Yes": 0.2745,
+      "No": 0.7255
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "BOA launches a USD stablecoin in 2025?",
+    "outcome": {
+      "Yes": 0.355,
+      "No": 0.645
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ferrari be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.012,
+      "No": 0.988
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Red Bull Racing be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.012,
+      "No": 0.988
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Mercedes be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.005,
+      "No": 0.995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will McLaren be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.9665,
+      "No": 0.0335
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Aston Martin be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Alpine be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Haas be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Racing Bulls be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Williams be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Sauber be the 2025 Constructors Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "F1 season canceled or other team wins?",
+    "outcome": {
+      "Yes": 0.001,
+      "No": 0.999
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Max Verstappen be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.036,
+      "No": 0.964
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Liam Lawson be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Charles Leclerc be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Lewis Hamilton be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will George Russell be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Andrea Kimi Antonelli be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Lando Norris be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.385,
+      "No": 0.615
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Oscar Piastri be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.5505,
+      "No": 0.4495
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Fernando Alonso be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Lance Stroll be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Pierre Gasly be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Jack Doohan be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Esteban Ocon be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Oliver Bearman be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Yuki Tsunoda be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Isack Hadjar be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Alexander Albon be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Carlos Sainz Jr. be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Nico H\u00fclkenberg be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will Gabriel Bortoleto be the 2025 Drivers Champion?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-12-07T12:00:00Z"
+  },
+  {
+    "question": "Will the New York Yankees win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.095,
+      "No": 0.905
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Toronto Blue Jays win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0355,
+      "No": 0.9645
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Tampa Bay Rays win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.019,
+      "No": 0.981
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Baltimore Orioles win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Boston Red Sox win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0265,
+      "No": 0.9735
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Cleveland Guardians win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0045,
+      "No": 0.9955
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Chicago White Sox win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Minnesota Twins win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0075,
+      "No": 0.9925
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Detroit Tigers win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.1045,
+      "No": 0.8955
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Kansas City Royals win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Houston Astros win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.077,
+      "No": 0.923
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Seattle Mariners win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.037,
+      "No": 0.963
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Los Angeles Angels win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Texas Rangers win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0095,
+      "No": 0.9905
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Athletics win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Atlanta Braves win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0045,
+      "No": 0.9955
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the New York Mets win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.063,
+      "No": 0.937
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Philadelphia Phillies win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0785,
+      "No": 0.9215
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Miami Marlins win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Washington Nationals win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the St. Louis Cardinals win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0075,
+      "No": 0.9925
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Milwaukee Brewers win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0335,
+      "No": 0.9665
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Chicago Cubs win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0695,
+      "No": 0.9305
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Cincinnati Reds win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0075,
+      "No": 0.9925
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Pittsburgh Pirates win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Los Angeles Dodgers win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.275,
+      "No": 0.725
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the San Diego Padres win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0175,
+      "No": 0.9825
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the San Francisco Giants win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0195,
+      "No": 0.9805
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Arizona Diamondbacks win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0035,
+      "No": 0.9965
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Colorado Rockies win the 2025 World Series?",
+    "outcome": {
+      "Yes": 0.0025,
+      "No": 0.9975
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the New York Yankees win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.235,
+      "No": 0.765
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Toronto Blue Jays win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.092,
+      "No": 0.908
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Tampa Bay Rays win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.0405,
+      "No": 0.9595
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Baltimore Orioles win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.003,
+      "No": 0.997
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Boston Red Sox win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.0555,
+      "No": 0.9445
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Cleveland Guardians win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.0075,
+      "No": 0.9925
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Chicago White Sox win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.005,
+      "No": 0.995
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Minnesota Twins win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.023,
+      "No": 0.977
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Detroit Tigers win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.265,
+      "No": 0.735
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Kansas City Royals win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.01,
+      "No": 0.99
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Houston Astros win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.185,
+      "No": 0.815
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Seattle Mariners win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.075,
+      "No": 0.925
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Los Angeles Angels win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.004,
+      "No": 0.996
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Texas Rangers win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.023,
+      "No": 0.977
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Athletics win the 2025 American League Championship?",
+    "outcome": {
+      "Yes": 0.005,
+      "No": 0.995
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Atlanta Braves win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.012,
+      "No": 0.988
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the New York Mets win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.13,
+      "No": 0.87
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Philadelphia Phillies win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.156,
+      "No": 0.844
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Miami Marlins win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.001,
+      "No": 0.999
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Washington Nationals win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.002,
+      "No": 0.998
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the St. Louis Cardinals win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.0185,
+      "No": 0.9815
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Milwaukee Brewers win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.073,
+      "No": 0.927
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Chicago Cubs win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.125,
+      "No": 0.875
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Cincinnati Reds win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.011,
+      "No": 0.989
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Pittsburgh Pirates win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.0005,
+      "No": 0.9995
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Los Angeles Dodgers win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.41,
+      "No": 0.59
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the San Diego Padres win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.039,
+      "No": 0.961
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the San Francisco Giants win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.0405,
+      "No": 0.9595
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Arizona Diamondbacks win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.008,
+      "No": 0.992
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will the Colorado Rockies win the 2025 National League Championship?",
+    "outcome": {
+      "Yes": 0.001,
+      "No": 0.999
+    },
+    "endDate": "2025-10-31T12:00:00Z"
+  },
+  {
+    "question": "Will Scottie Scheffler win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.4755,
+      "No": 0.5245
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Xander Schauffele win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.068,
+      "No": 0.932
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Rory McIlroy win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.225,
+      "No": 0.775
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Collin Morikawa win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.056,
+      "No": 0.944
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Ludvig Aberg win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.0475,
+      "No": 0.9525
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Viktor Hovland win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.0195,
+      "No": 0.9805
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Hideki Matsuyama win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.024,
+      "No": 0.976
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Patrick Cantlay win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.019,
+      "No": 0.981
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Justin Thomas win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.033,
+      "No": 0.967
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Tom Kim win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.008,
+      "No": 0.992
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Sahith Theegala win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.0095,
+      "No": 0.9905
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Tony Finau win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.0165,
+      "No": 0.9835
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Wyndham Clark win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.011,
+      "No": 0.989
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Russell Henley win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.025,
+      "No": 0.975
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Jordan Spieth win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.02,
+      "No": 0.98
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Cameron Young win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.013,
+      "No": 0.987
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Sam Burns win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.0205,
+      "No": 0.9795
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Sungjae Im win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.017,
+      "No": 0.983
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "Will Tommy Fleetwood win the 2025 FedEx Cup?",
+    "outcome": {
+      "Yes": 0.021,
+      "No": 0.979
+    },
+    "endDate": "2025-09-30T12:00:00Z"
+  },
+  {
+    "question": "White girlfriend who shot Black bf guilty? ",
+    "outcome": {
+      "Yes": 0.0555,
+      "No": 0.9445
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Scottie Scheffler win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.25,
+      "No": 0.75
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Xander Schauffele win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.0245,
+      "No": 0.9755
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Rory McIlroy win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.145,
+      "No": 0.855
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Collin Morikawa win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.006,
+      "No": 0.994
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Ludvig Aberg win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.016,
+      "No": 0.984
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Viktor Hovland win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.024,
+      "No": 0.976
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Hideki Matsuyama win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.003,
+      "No": 0.997
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Patrick Cantlay win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.0065,
+      "No": 0.9935
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Justin Thomas win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.0275,
+      "No": 0.9725
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Tom Kim win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.031,
+      "No": 0.969
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Sahith Theegala win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.0015,
+      "No": 0.9985
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  },
+  {
+    "question": "Will Tony Finau win The 2025 Open Championship?",
+    "outcome": {
+      "Yes": 0.003,
+      "No": 0.997
+    },
+    "endDate": "2025-12-31T12:00:00Z"
+  }
+]
